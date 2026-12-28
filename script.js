@@ -2,7 +2,7 @@ const MENU_DATA = [
   {
     category: "باور فروتيلا",
     items: [
-      { name: "عصير أفوكادو بيور", prices: [{ size: "L", price: 130 }, { size: "لتر", price: 250 }] },
+       { name: "عصير أفوكادو بيور", prices: [{ size: "L", price: 130 }, { size: "لتر", price: 250 }] },
       { name: "أفوكادو كاجو أو بندق أو لوز", prices: [{ size: "L", price: 160 }, { size: "لتر", price: 310 }] },
       { name: "أفوكادو مكسرات مشكلة", prices: [{ size: "L", price: 160 }, { size: "لتر", price: 300 }] },
       { name: "سوبر أفوكادو فروتيلا", prices: [{ size: "L", price: 140 }, { size: "لتر", price: 270 }] },
